@@ -8,7 +8,7 @@
 
 - [ ] Playing implementation
  - [x] Notes are processing input
- - [x] An auto-bot to send timed input for testing
+ - [ ] An auto-bot to send timed input for testing (*I thought it were all set but it is missing some hold notes...*)
  - [x] Hit result and combo UI
  - [ ] Process user gesture
  - [ ] Group hit results to PERFECT, NICE, GOOD, BAD
@@ -21,3 +21,5 @@
 - [ ] Map-specific skin
 - [ ] Implement AR, OD concepts
 - [ ] More effects
+ - [x] Rotation
+ - [ ] Kiai sections
